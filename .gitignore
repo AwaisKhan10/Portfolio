@@ -48,3 +48,5 @@ app.*.map.json
 /android/app/release
 /android/app/build/
 pubspec.lock
+config.bat
+node_modules
